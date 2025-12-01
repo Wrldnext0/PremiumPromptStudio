@@ -1,0 +1,5 @@
+{
+  "name": "PremiumPromptStudio",
+  "description": "A futuristic AI-powered studio that analyzes reference images to generate premium, high-fidelity CGI and UGC prompts for viral content creation.",
+  "requestFramePermissions": []
+}
